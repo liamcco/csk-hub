@@ -6,6 +6,19 @@ GitHub Release. See "Releasing" in [deploy/README.md](deploy/README.md#releasing
 
 ## Unreleased
 
+## v0.2.0 — 2026-12-19
+
+Releases now deploy themselves: to staging at once, and to production through a reviewed pull
+request in csk-infra. Nothing changes for members or administrators.
+
+### For deployers
+
+- Publishing a GitHub Release asks csk-infra to deploy it. A release candidate or beta
+  (`v0.3.0-rc.1`) goes to staging only; a release (`v0.3.0`) goes to staging and opens a
+  production deployment PR, which deploys when merged. Staging only ever moves forward.
+- The production PR says whether migrations changed since the previous release, not since its
+  release candidate.
+
 ## v0.1.1 — 2026-12-18
 
 A security update for self-hosting Hub next to other apps on the same domain.
