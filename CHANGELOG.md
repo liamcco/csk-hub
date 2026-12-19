@@ -6,6 +6,11 @@ GitHub Release. See "Releasing" in [deploy/README.md](deploy/README.md#releasing
 
 ## Unreleased
 
+## v0.3.0 — 2026-12-19
+
+Hub's VAPID key pair is now an ordinary runtime secret: the browser reads the public key from the
+API, so the web image no longer has it built in. Nothing changes for members or administrators.
+
 ### For deployers
 
 - Releasing now uses the organization's shared workflows, and every step also runs from a laptop
