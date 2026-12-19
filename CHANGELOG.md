@@ -6,6 +6,13 @@ GitHub Release. See "Releasing" in [deploy/README.md](deploy/README.md#releasing
 
 ## Unreleased
 
+### For administrators
+
+- **Utantill access control.** Admins can enable the new Utantill access control claim group on an
+  OIDC client. It releases `https://chalmerssangkor.se/claims/utantill-roles` with `utantill-admin`
+  for active Hub Admins, so Utantill can grant editing through Hub instead of its bootstrap editor
+  email.
+
 ## v0.3.1 — 2026-12-19
 
 A health endpoint and the shared migrate command, so csk-infra treats Hub like every other CSK app.
