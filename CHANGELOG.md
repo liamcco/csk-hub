@@ -10,6 +10,12 @@ GitHub Release. See "Releasing" in [deploy/README.md](deploy/README.md#releasing
 
 - Releasing now uses the organization's shared workflows, and every step also runs from a laptop
   when GitHub Actions can't: see "Without GitHub Actions" in deploy/README.md.
+- The web image no longer has the VAPID public key built in: the browser reads it from the API
+  (`GET /api/v1/account/push-subscriptions/public-key`). Changing the stack's VAPID key pair no
+  longer needs a new release, and staging can have a pair of its own. The `VAPID_PUBLIC_KEY`
+  repository variable, the `VITE_VAPID_PUBLIC_KEY` build argument and the Vercel environment
+  variable of that name are no longer used and can be deleted once this release is deployed.
+  Nothing changes for members: keeping the same key pair keeps existing subscriptions.
 
 ## v0.2.0 — 2026-12-19
 
