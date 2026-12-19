@@ -6,6 +6,15 @@ GitHub Release. See "Releasing" in [deploy/README.md](deploy/README.md#releasing
 
 ## Unreleased
 
+Nothing changes for members or administrators.
+
+### Deployment
+
+- **A health endpoint.** `GET /api/health` answers 200 with `{"status":"ok","version":…}` once the
+  database answers, and 503 before. The API image's healthcheck uses it instead of `/api/auth/ok`.
+- **`bun run db:migrate`** runs migrations in the API image, the same command as every CSK app.
+  `bun cli.js migrate --yes` still works, so existing stacks need no change.
+
 ## v0.3.0 — 2026-12-19
 
 Hub's VAPID key pair is now an ordinary runtime secret: the browser reads the public key from the
