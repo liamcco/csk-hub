@@ -6,6 +6,11 @@ GitHub Release. See "Releasing" in [deploy/README.md](deploy/README.md#releasing
 
 ## Unreleased
 
+### For deployers
+
+- Releasing now uses the organization's shared workflows, and every step also runs from a laptop
+  when GitHub Actions can't: see "Without GitHub Actions" in deploy/README.md.
+
 ## v0.2.0 — 2026-12-19
 
 Releases now deploy themselves: to staging at once, and to production through a reviewed pull
