@@ -6,9 +6,12 @@ GitHub Release. See "Releasing" in [deploy/README.md](deploy/README.md#releasing
 
 ## Unreleased
 
+## v0.3.1 — 2026-12-19
+
+A health endpoint and the shared migrate command, so csk-infra treats Hub like every other CSK app.
 Nothing changes for members or administrators.
 
-### Deployment
+### For deployers
 
 - **A health endpoint.** `GET /api/health` answers 200 with `{"status":"ok","version":…}` once the
   database answers, and 503 before. The API image's healthcheck uses it instead of `/api/auth/ok`.
